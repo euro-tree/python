@@ -1,0 +1,2 @@
+# python
+🐍💰🪙🍀📚Path to knowledge 📿
